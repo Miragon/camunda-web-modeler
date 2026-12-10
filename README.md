@@ -103,6 +103,17 @@ Next: the [guide](docs/guide.md) and the [examples](examples).
 
 How to build, test and change the project is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Credits
+
+Built and maintained by [Miragon](https://miragon.io/), a consultancy for process
+automation and software architecture. It builds on
+[bpmn-js](https://github.com/bpmn-io/bpmn-js) and
+[dmn-js](https://github.com/bpmn-io/dmn-js) by [bpmn.io](https://bpmn.io/).
+
+Looking for more? See [our other tools](https://miragon.io/tools/), or learn BPMN and DMN
+with your own processes in our
+[BPMN training](https://miragon.io/trainings/bpmn-training/) (in German).
+
 ## License
 
 [Apache 2.0](LICENSE), Copyright 2021 FlowSquad GmbH. The bpmn.io license applies as well:
