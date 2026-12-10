@@ -111,5 +111,5 @@ Looking for more? See [our other tools](https://miragon.io/tools/), or learn BPM
 
 ## License
 
-[Apache 2.0](LICENSE), Copyright 2021 FlowSquad GmbH. The bpmn.io license applies as well:
+[Apache 2.0](LICENSE), Copyright 2021 Miragon GmbH. The bpmn.io license applies as well:
 keep the bpmn.io logo in the bottom-right corner of the canvas.
