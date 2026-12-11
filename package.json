@@ -37,6 +37,7 @@
     "dmn"
   ],
   "license": "Apache-2.0",
+  "funding": "https://github.com/sponsors/Miragon",
   "files": [
     "dist",
     "!dist/docs"
