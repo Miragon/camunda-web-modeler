@@ -75,7 +75,7 @@ jobs:
           persist-credentials: false
 
       - name: Check pinned dependencies
-        uses: Miragon/pin-npm-dependencies@d2acf74caf2f8e536d79267adb75e1d0b6a3d8ce # v1.2.3
+        uses: Miragon/actions/pin-npm-dependencies@55d8928074c014e92dc1446023b7e00a6da3e7e5 # v1.1.0
 
       - name: Corepack enable
         run: corepack enable
